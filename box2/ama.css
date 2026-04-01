@@ -1,0 +1,568 @@
+* {  
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box; /* Ensures padding doesn't break widths */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#hover:hover {
+    border: 1px solid white;
+}
+#hover-b:hover {
+    border: 1px solid black;
+}
+.category pre:hover {
+    border: 1px solid white;
+}
+a:hover {
+   border: 1px solid black;
+}
+.s-image:hover {
+    border: 3px solid #2162A1;
+}
+.image:hover {
+    border: 1px solid black;
+}
+
+/* NAVBAR */
+.navbar {
+    color: white;
+    width: 100%;
+    min-height: 60px;
+    background-color: #0f1111;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 100; /* Increased to stay above everything */
+    padding: 5px 10px;
+    flex-wrap: wrap; /* Allows search bar to drop down on mobile */
+    gap: 10px;
+}
+.nv-logo {
+     width: 100px;
+     height: 35px;
+     background-image: url('logo.png');
+     background-size: contain;
+     background-repeat: no-repeat;
+     background-position: center;
+}
+.loc-icon {
+    margin-top: 7px;
+}
+.add {
+    max-width: 150px;
+    height: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: center;
+}
+.first {
+    color: #CCCCCC;
+    font-size: 12px;
+    width: 100%;
+    height: 14px;
+    margin-left: 5px;
+}
+.second {
+    font-size: 14px;
+    width: 75%;
+    height: 16px;
+    margin-left: 5px;
+    font-weight: bold;
+}
+.address {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+/* SEARCH BAR */
+#search-bar {
+    display: flex;
+    align-items: center;
+    flex: 1; /* Allows it to grow and fill space */
+    min-width: 250px;
+    margin: 0 10px;
+}
+.menu {
+    font-size: 14px;
+    width: auto;
+    height: 39px;
+    padding-left: 8px;
+    border: none;
+    border-top-left-radius: 6px;
+    border-bottom-left-radius: 6px;
+    background-color: #E6E6E6;
+}
+.search-bar {
+    border: none;
+    font-size: medium;
+    width: 100%; /* Takes remaining space inside flex container */
+    height: 39px;
+    padding-left: 10px;
+    outline: none;
+}
+.search {
+    width: 45px;
+    height: 39px;
+    background-color: rgba(233, 158, 29, 0.916);
+    font-size: 20px;
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+/* NAV RIGHT SIDE */
+.sign {
+    cursor: pointer;
+}
+.hello {
+    margin-left: 3px;
+    font-size: 12px;
+}
+.account {
+    font-size: 14px;
+    color: white;
+    background-color: #0f1111;
+    border: none;
+    font-weight: bold;
+}
+.return {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    cursor: pointer;
+}
+.Cart {
+    height: 50px;
+    display: flex;
+    align-items: flex-end;
+    padding-bottom: 5px;
+    cursor: pointer;
+} 
+.number {
+    color: #F08804;
+    font-weight: bold;
+    position: absolute;
+    margin-top: -15px;
+    margin-left: 12px;
+}
+#cart-icon {
+    font-size: 30px;
+}
+.word {
+    margin-left: 5px;
+    font-weight: bold;
+    margin-bottom: 2px;
+}
+
+/* CATEGORY MENU */
+.category {
+    margin-top: 60px; /* Offset for fixed navbar */
+    height: 39px;
+    padding: 0px 20px;
+    background-color: #232F3E;
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: white;
+    gap: 15px;
+    overflow-x: auto; /* Allows scrolling on small screens */
+    white-space: nowrap;
+}
+.category::-webkit-scrollbar {
+    display: none; /* Hides scrollbar for clean look */
+}
+#menu-icon {
+    font-size: 20px;
+    margin-right: 5px;
+}
+
+/* MAIN CONTENT */
+.hero {
+    position: relative;
+    height: 400px;
+    background-image: url('watch.png');
+    background-size: cover;
+    background-position: center top;
+}
+.left, .right {
+    width: 50px;
+    height: 250px;
+    position: absolute;
+    font-size: 48px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.left { left: 0px; }
+.right { right: 0px; }
+
+.content {
+    width: 100%;
+    background-color: #E3E6E6; /* Amazon standard background */
+    padding-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* CONTAINER 1 (Overlaps Hero) */
+.container {
+    position: relative;
+    margin-top: -150px; /* Overlaps the hero image naturally */
+    z-index: 5;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.box {
+    flex: 1 1 calc(25% - 20px);
+    min-width: 280px; /* Prevents columns from getting too tiny */
+    max-width: 400px;
+    height: 420px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0;
+    justify-content: space-between;
+}
+.box-head {
+    font-size: 21px;
+    color: #0F1111;
+    padding: 0 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.box-foot {
+  padding: 0 20px;
+  margin-top: 10px;
+}
+p {
+  font-size: 12px;
+  color: #0F1111;
+}
+.inner-box {
+    width: 100%;
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 0 10px;
+}
+.in-box {
+    width: 45%;
+    height: 45%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.image {
+    width: 100%;
+    height: 80%;
+    margin-bottom: 5px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+}
+a {
+    font-size: 13px;
+    color: #007185; /* Amazon blue */
+    text-decoration: none;
+    cursor: pointer;
+}
+.single-box {
+    width: 88%;
+    height: 250px;
+    margin: 0 auto;
+}
+
+/* CONTAINER 2 */
+.container2 {
+    width: 96%;
+    margin: 20px auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    background-color: white;
+    padding: 20px;
+}
+.con2-head {
+    width: 100%;
+    font-size: 21px;
+    padding-bottom: 10px;
+    color: #0F1111;
+    font-weight: bold;
+}
+.box2 {
+    flex: 1 1 150px;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+}
+
+/* CONTAINER 3 */
+.container3 {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 0 20px;
+}
+.box3 {
+    flex: 1 1 calc(25% - 20px);
+    min-width: 280px;
+    max-width: 400px;
+    height: 420px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: white;
+    padding: 20px;
+}
+.f-image {
+    width: 100%;
+    height: 150px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: pointer;
+}
+.disc {
+    font-size: 13px;
+    margin-top: 10px;
+    color: #0F1111;
+}
+.price {
+    font-size: 21px;
+    display: flex;
+    align-items: baseline;
+    margin-top: 5px;
+}
+.b-image {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-top: 10px;
+}
+.s-image {
+    width: 40px;
+    height: 40px;
+    background-size: cover;
+    background-position: center;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* SIGN IN COMPONENT (Flattened nested CSS) */
+.sign-in {
+    width: 100%;
+    padding: 35px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    margin-top: 30px;
+}
+.sign-in #head {
+    font-size: 14px;
+    font-weight: bolder;
+    margin-bottom: 5px;
+}
+.sign-in .but {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    margin-top: 10px;
+}
+.sign-in #but {
+    width: 200px;
+    padding: 8px 0;
+    font-size: 14px;
+    font-weight: bold;
+    background-color: #FFD814;
+    border: 1px solid #FCD200;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.sign-in .circle {
+    display: none; /* Removed the circles as standard Amazon doesn't use them here, but you can add them back if you prefer */
+}
+.sign-in #con {
+    font-size: 12px;
+}
+
+/* FOOTER */
+footer {
+    width: 100%;
+    background-color: #232f3e;
+}
+.back {
+    color: white;
+    height: 50px;
+    background-color: #37475A;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    cursor: pointer;
+}
+.back:hover {
+    background-color: #485769;
+}
+.list {
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    padding: 40px 20px;
+    border-bottom: 0.5px solid #3A4553;
+}
+.list-content {
+    flex: 1;
+    min-width: 150px; /* Allows columns to drop down safely */
+    margin-bottom: 20px;
+}
+.list-content p {
+    font-size: 16px;
+    color: white;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.list-content li {
+    font-size: 14px;
+    color: #DDDDDD;
+    list-style: none;
+    padding: 4px 0px;
+    cursor: pointer;
+}
+.list-content li:hover {
+    text-decoration: underline;
+}
+
+.fo-logo {
+    height: 80px;
+    background-color: #232f3e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.fo-image {
+    width: 100px;
+    height: 40px;
+    background-image: url('logo.png'); /* Switched to main logo for visibility */
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.fo-back {
+    background-color: #131A22;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+}
+.fo-disc {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.fo-list {
+    width: 150px;
+    margin-bottom: 15px;
+}
+.fo-list p {
+    color: #DDDDDD;
+    font-size: 12px;
+    font-weight: bold;
+}
+.fo-list li {
+    list-style: none;
+    color: #999999;
+    font-size: 11px;
+    cursor: pointer;
+}
+.fo-list li:hover {
+    text-decoration: underline;
+}
+.copyright {
+    font-size: 12px;
+    color: #DDDDDD;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+
+/* =========================================
+   MEDIA QUERIES (RESPONSIVENESS RULES)
+   ========================================= */
+
+/* TABLET LAYOUT */
+@media (max-width: 1024px) {
+    .address, .return {
+        display: none; /* Hides location and returns text to save navbar space */
+    }
+    .box, .box3 {
+        flex: 1 1 calc(50% - 20px); /* 2 items per row instead of 4 */
+    }
+}
+
+/* MOBILE LAYOUT */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column; /* Stacks the navbar elements */
+        align-items: flex-start;
+        padding-bottom: 10px;
+    }
+    .navbar > div {
+        margin-bottom: 10px;
+    }
+    #search-bar {
+        width: 100%; /* Search bar takes full width on mobile */
+        margin: 0;
+        order: 5; /* Pushes search bar to the bottom of the navbar */
+    }
+    .category {
+        margin-top: 110px; /* Adjusts top margin to account for taller navbar */
+    }
+    .hero {
+        height: 250px; /* Smaller banner on mobile */
+    }
+    .container {
+        margin-top: -50px; /* Adjust overlap for smaller hero image */
+    }
+    .box, .box3 {
+        flex: 1 1 100%; /* 1 item per row */
+    }
+    .list {
+        flex-direction: column; /* Footer links stack vertically */
+    }
+    .fo-list {
+        width: 45%; /* 2 columns for bottom footer links */
+    }
+}
